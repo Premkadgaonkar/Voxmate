@@ -1,0 +1,4 @@
+voxmate-venv/
+python_embedded/
+__pycache__/
+*.py[cod]
